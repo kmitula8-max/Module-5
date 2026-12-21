@@ -77,6 +77,8 @@ print("Location:", obj.getLocation())
 
 ## Sample Output
 <img width="418" height="306" alt="Screenshot 2026-12-21 193018" src="https://github.com/user-attachments/assets/b34ba8b8-04af-4f13-8d23-194aa24f4814" />
+
+
 ## Result
 Thus, the Python program demonstrating multilevel inheritance was executed successfully.
 
